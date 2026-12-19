@@ -1,0 +1,28 @@
+{
+  "name": "campus-plus",
+  "private": true,
+  "version": "2.0.0",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --filter @campus-plus/web dev",
+    "build": "pnpm --filter @campus-plus/web build",
+    "start": "pnpm --filter @campus-plus/web start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm --filter @campus-plus/web lint",
+    "format:check": "prettier --check \"apps/**/*.{ts,tsx,css}\" \"packages/**/*.{ts,tsx}\" \"e2e/**/*.ts\"",
+    "e2e": "node preview.mjs && playwright test",
+    "offline": "node preview.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.52.0",
+    "esbuild": "0.28.2",
+    "eslint": "^9.24.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "vitest": "4.1.12",
+    "@types/node": "^24.0.0"
+  }
+}

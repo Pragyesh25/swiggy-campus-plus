@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+out/
+coverage/
+playwright-report/
+test-results/
+.env
+.env.local
+*.tsbuildinfo
+packages/mcp/discovered-tools.json
+packages/mcp/fixtures/*.live.json
+
+.vercel/
+.env.*
+!.env.example
+CampusPlus_19Dec_Offline.html

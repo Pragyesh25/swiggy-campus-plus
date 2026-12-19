@@ -1,0 +1,9 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+allowBuilds:
+  esbuild: true
+  msw: false
+overrides:
+  postcss: '8.5.35'
+  zod: '4.6.7'
